@@ -300,3 +300,5 @@ body{background-attachment:scroll!important}
 .site-header nav a+a::before{content:""!important;position:absolute;left:0;top:50%;width:1px!important;height:18px!important;margin-top:-9px!important;background:rgba(255,255,255,.42)!important;display:block!important}
 /* 메뉴 글씨 한 단계 줄임 */
 @media (min-width:761px){.site-header nav a{font-size:16px!important;padding-inline:22px!important}.site-header nav a.active::after{left:22px!important;right:22px!important}.site-header nav a+a::before{height:15px!important;margin-top:-7.5px!important}}
+/* 메뉴 5개: 태블릿 폭에서 간격 줄임 */
+@media (min-width:761px) and (max-width:1000px){.site-header nav a{font-size:15px!important;padding-inline:13px!important}.site-header nav a:last-child{padding-right:0!important}.site-header nav a.active::after{left:13px!important;right:13px!important}.site-header .lab-brand img{height:38px;width:auto}}
