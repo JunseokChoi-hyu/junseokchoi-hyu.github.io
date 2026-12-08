@@ -302,3 +302,23 @@ body{background-attachment:scroll!important}
 @media (min-width:761px){.site-header nav a{font-size:16px!important;padding-inline:22px!important}.site-header nav a.active::after{left:22px!important;right:22px!important}.site-header nav a+a::before{height:15px!important;margin-top:-7.5px!important}}
 /* 메뉴 5개: 태블릿 폭에서 간격 줄임 */
 @media (min-width:761px) and (max-width:1000px){.site-header nav a{font-size:15px!important;padding-inline:13px!important}.site-header nav a:last-child{padding-right:0!important}.site-header nav a.active::after{left:13px!important;right:13px!important}.site-header .lab-brand img{height:38px;width:auto}}
+
+/* 헤더 왼쪽: 한양대 사자 마크 + 학교명 (연구실 로고 대신) */
+.site-header .hy-brand{display:flex;align-items:center;gap:14px;color:#fff;text-decoration:none;flex:none;font-family:'Noto Sans KR',sans-serif}
+.hy-brand img{display:block;width:46px;height:46px;transition:opacity .2s}
+.hy-brand span{display:flex;flex-direction:column;justify-content:center;gap:5px;height:40px;padding-left:14px;border-left:1px solid rgba(255,255,255,.4)}
+.hy-brand b{font-size:20px;font-weight:800;line-height:1;letter-spacing:-.02em;white-space:nowrap}
+.hy-brand small{font-size:10.5px;font-weight:700;line-height:1;letter-spacing:.2em;color:rgba(255,255,255,.7);white-space:nowrap}
+@media (min-width:761px) and (max-width:1000px){.hy-brand img{width:40px;height:40px}.hy-brand b{font-size:17px}.hy-brand small{font-size:9px;letter-spacing:.16em}}
+@media (max-width:760px){.site-header .hy-brand{gap:11px}.hy-brand img{width:34px;height:34px}.hy-brand span{height:32px;gap:4px;padding-left:11px}.hy-brand b{font-size:16px}.hy-brand small{font-size:8.5px;letter-spacing:.17em}}
+@media (max-width:760px){.site-header nav{gap:12px!important;justify-content:space-between}.site-header nav a{font-size:14px!important;flex:none}.site-header nav a+a{padding-left:12px!important}.site-header nav a+a.active::after{left:12px!important}}
+@media (max-width:360px){.site-header nav{justify-content:flex-start}.site-header nav a{font-size:13px!important}}
+
+/* 사자 마크 다시: 더 크게 꽉 차게, 마우스 효과 없음 */
+.site-header .hy-brand{gap:16px}
+.hy-brand img{width:54px!important;height:54px!important;opacity:1!important;transition:none}
+.hy-brand span{height:46px;gap:7px;padding-left:16px;border-left:1px solid rgba(255,255,255,.45)}
+.hy-brand b{font-size:22px}
+.hy-brand small{font-size:11px;letter-spacing:.22em}
+@media (min-width:761px) and (max-width:1000px){.site-header .hy-brand{gap:13px}.hy-brand img{width:46px!important;height:46px!important}.hy-brand span{height:40px;gap:5px;padding-left:13px}.hy-brand b{font-size:18px}.hy-brand small{font-size:9px;letter-spacing:.18em}}
+@media (max-width:760px){.site-header .hy-brand{gap:11px}.hy-brand img{width:38px!important;height:38px!important}.hy-brand span{height:34px;gap:5px;padding-left:11px}.hy-brand b{font-size:16.5px}.hy-brand small{font-size:8.5px;letter-spacing:.18em}}

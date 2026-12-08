@@ -153,3 +153,7 @@
 .hero-about-ic{width:17px;height:17px}
 @media (min-width:901px){.hero-copy{max-width:640px}}
 @media (max-width:900px){.hero-stage .hero h1{font-size:46px!important}.hero-stage .hero-lead{font-size:17px!important}}
+
+/* 소속 줄: 모바일에서는 학교명을 다음 줄로 */
+.hero-role .hr-uni i{font-style:normal}
+@media (max-width:620px){.hero-role{flex-wrap:wrap;row-gap:4px}.hero-role .hr-uni{flex-basis:100%;text-align:center}.hero-role .hr-uni i{display:none}}
