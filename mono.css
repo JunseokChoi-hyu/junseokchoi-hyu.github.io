@@ -322,3 +322,9 @@ body{background-attachment:scroll!important}
 .hy-brand small{font-size:11px;letter-spacing:.22em}
 @media (min-width:761px) and (max-width:1000px){.site-header .hy-brand{gap:13px}.hy-brand img{width:46px!important;height:46px!important}.hy-brand span{height:40px;gap:5px;padding-left:13px}.hy-brand b{font-size:18px}.hy-brand small{font-size:9px;letter-spacing:.18em}}
 @media (max-width:760px){.site-header .hy-brand{gap:11px}.hy-brand img{width:38px!important;height:38px!important}.hy-brand span{height:34px;gap:5px;padding-left:11px}.hy-brand b{font-size:16.5px}.hy-brand small{font-size:8.5px;letter-spacing:.18em}}
+/* 한양 심볼(원형)으로 교체 */
+.hy-brand img{width:52px!important;height:52px!important}
+@media (min-width:761px) and (max-width:1000px){.hy-brand img{width:44px!important;height:44px!important}}
+@media (max-width:760px){.hy-brand img{width:36px!important;height:36px!important}}
+/* 헤더 메뉴 크게 (데스크톱) */
+@media (min-width:1001px){.site-header nav a{font-size:18.5px!important;padding-inline:26px!important}.site-header nav a:last-child{padding-right:0!important}.site-header nav a.active::after{left:26px!important;right:26px!important;height:2.5px}.site-header nav a.active:last-child::after{right:0!important}.site-header nav a+a::before{height:18px!important;margin-top:-9px!important}}
