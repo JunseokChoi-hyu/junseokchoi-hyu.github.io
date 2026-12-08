@@ -959,7 +959,9 @@ footer{margin-top:28px!important}
 @media (max-width:900px){.m6views figure,.m6views figure.w{height:140px}.m6views img,.m6views figure.w img{max-height:104px}}
 /* way back to the main website: logo and the leftmost nav item */
 .home-logo{display:flex;align-items:center;flex:none;border-radius:8px}
-.home-logo:hover .lab{opacity:.8}
+.home-logo{gap:18px;text-decoration:none;color:inherit;cursor:pointer}
+.home-logo:hover .lab{opacity:.85}
+.home-logo:hover .ttl b{color:var(--cobalt)}
 .top nav a.home{display:inline-flex;align-items:center;gap:4px;color:var(--sub)}
 .top nav a.home:hover{color:var(--ink)}
 
@@ -1024,9 +1026,7 @@ footer .mail{color:#0b2a5b!important}
 </head>
 <body>
 <header class="top">
-  <a class="home-logo" href="https://junseokchoi-hyu.github.io/" title="홈페이지로 돌아가기"><img class="lab" src="img/hanyang-seal@1x.png" srcset="img/hanyang-seal@1x.png 1x, img/hanyang-seal@2x.png 2x, img/hanyang-seal@3x.png 3x" alt="한양대학교" width="46" height="46"></a>
-  <div class="bar"></div>
-  <div class="ttl"><b>Text2CAD</b><span>Hanyang University ERICA</span></div>
+  <a class="home-logo" href="https://junseokchoi-hyu.github.io/" title="홈페이지로 돌아가기"><img class="lab" src="img/hanyang-seal@1x.png" srcset="img/hanyang-seal@1x.png 1x, img/hanyang-seal@2x.png 2x, img/hanyang-seal@3x.png 3x" alt="한양대학교" width="46" height="46"><div class="bar"></div><div class="ttl"><b>Text2CAD</b><span>Hanyang University ERICA</span></div></a>
   <nav><a class="home" href="https://junseokchoi-hyu.github.io/"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>Home</a><a href="#demo">데모</a><a href="#how">파이프라인</a><a href="#valid">기준 형상</a></nav>
 </header>
 
